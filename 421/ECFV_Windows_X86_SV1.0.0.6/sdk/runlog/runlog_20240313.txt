@@ -1,0 +1,10 @@
+15:28:24 636 P18112 T18132 websocket_base.cpp     133 [ERROR] ws server start success ...
+15:28:24 639 P18112 T18136 websocket_base.cpp     179 [ERROR] wss server start success ...
+15:28:25 415 P18112 T18116 websocket_base.cpp      66 [ERROR] websocket server state [1, 1]
+15:32:53 084 P18112 T18132 ecfv_sdk_cls.cpp       813 [ERROR] init_alglib. vapis_init_handle failed. nret = [-15 -> -19]
+15:32:53 084 P18112 T18132 ecfv_sdk_web.cpp        49 [ERROR] sdk init failed. cur_cmd: 201
+15:32:55 295 P18112 T18132 ecfv_sdk_cls.cpp       813 [ERROR] init_alglib. vapis_init_handle failed. nret = [-15 -> -19]
+15:32:55 296 P18112 T18132 ecfv_sdk_web.cpp        49 [ERROR] sdk init failed. cur_cmd: 201
+15:34:04 174 P16576 T05364 ecfv_sdk_cls.cpp       813 [ERROR] init_alglib. vapis_init_handle failed. nret = [-15 -> -19]
+15:34:09 463 P13548 T06252 ecfv_sdk_cls.cpp       813 [ERROR] init_alglib. vapis_init_handle failed. nret = [-15 -> -19]
+15:34:31 840 P04752 T18412 ecfv_sdk_cls.cpp       813 [ERROR] init_alglib. vapis_init_handle failed. nret = [-15 -> -19]

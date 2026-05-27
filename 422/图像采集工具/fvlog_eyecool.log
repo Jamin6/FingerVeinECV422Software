@@ -1,0 +1,4 @@
+10:12:01.258  [ec_fv_cmd.cpp:95] ec_hid_enum_dev 枚举设备失败[-1]
+19:53:28.973  [ec_fv_cmd.cpp:95] ec_hid_enum_dev 枚举设备失败[-1]
+19:53:49.879  [ec_fv_cmd.cpp:521] ec_read_from_device 应答码错误[E][-14]
+19:53:49.879  [ec_fv_cmd.cpp:682] ec_dev_io 从设备中读取数据失败[-14]

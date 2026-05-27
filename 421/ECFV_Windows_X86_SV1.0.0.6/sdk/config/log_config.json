@@ -1,0 +1,7 @@
+{
+    "log_enable": 1,
+    "log_level": 0,
+    "log_directory": "log",
+    "log_name": "sdk.log",
+    "log_kept_days": 12
+}

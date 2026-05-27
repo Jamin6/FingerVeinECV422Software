@@ -1,0 +1,2 @@
+21:00:26 761 P07400 T79068 ecfv_sdk_cls.cpp       813 [ERROR] init_alglib. vapis_init_handle failed. nret = [-15 -> -19]
+21:00:28 604 P81772 T83924 ecfv_sdk_cls.cpp       813 [ERROR] init_alglib. vapis_init_handle failed. nret = [-15 -> -19]

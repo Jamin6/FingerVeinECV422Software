@@ -1,0 +1,13 @@
+{
+    "dev_vidpid":"735f:1202,735f:5101",
+    "websrv_ws_port": "18834",
+    "websrv_wss_port": "19934",
+    "websdk_srv_file": "ecfv_web_srv.exe",
+    "websdk_lib_file": "ecfv_sdk.dll",
+    "websdk_srv_start_task_name":"ecfv_web_srv_start",
+    "websdk_srv_guard_task_name":"ecfv_web_srv_guard",
+    "ec_log_days":"7",
+    "ec_log_path":"",
+    "ec_log_level":"2",
+    "play_sound":"1"
+}
